@@ -10,10 +10,16 @@ p{
 img{
     height: 500px;
     width: 500px;
-    border-radius:500px;
+    /*border-radius:500px;*/
+}
+@media(max-width:600px){
+    img{
+        height:auto;
+        width:100%;
+    }
 }
 video{
-    height: 500px;
+    width:100%;
 }
 ol{
     list-style-type: lower-roman;
@@ -42,6 +48,13 @@ nav{
     display: flex;
     flex-direction: row;
 }
+@MEDIA(MIN-WIDTH-1024PX){
+    NAV{
+        DISPLAY:FLEX;
+        FLEX-FDIRECTION:COLUMN;
+        GAP:50PX;
+    }
+}
 #p1{
     font-style: italic;
 }
@@ -50,4 +63,13 @@ nav{
 }
 .group{
     font-size: xx-large;
+}
+.grid{
+    display:grid;
+}
+@MEDIA(MIN-WIDTH:1024PX){
+    .GRID{
+        DISPLAY:GRID;
+        GRID-TEMPLATE-COLUMNS:33% 33% 33%;
+    }
 }
