@@ -1,59 +1,62 @@
 body{
-    color:green;
-    background-color:black;
+    color:azure;
+    background-color: black;
 }
-p{
-    font-family: 'Times New Roman', Times, serif;
-    font-size: xx-large;
-    font-style: italic;
-}
+
 img{
-    height: 500px;
-    width: 500px;
-    /*border-radius:500px;*/
-}
-@media(max-width:600px){
+   height: 500px;
+        width: 500px;
+    }
+   /* border-radius: 700px;*/
+
+@media(max-width: 600px){
     img{
-        height:auto;
-        width:100%;
+        height: auto;
+        width: 100%;
     }
 }
 video{
-    width:100%;
+   
+    width: 100%;
 }
+
 ol{
-    list-style-type: lower-roman;
+    list-style-type: upper-roman;
 }
+
 ul{
-    list-style-type: circle;
+    list-style-type: disc;
 }
 h1{
-    padding:50px;
-    border:1px solid red;
-    margin:50px;
+    padding: 50px;
+    border: 1px solid red;
+    margin: 50px;
 }
+
 button{
-    background-color: cornsilk;
-    padding:10px;
-    margin:20px;
+    background-color: chartreuse;
+     padding: 10px;
+     margin: 20px;
 }
 button:hover{
-    background-color:brown;
+    background-color: brown;
+
 }
-table, th,td{
-    border: 1px solid white;
+table,th,td{
+    border: 1px solid yellow;
     border-collapse: collapse;
 }
 nav{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
 }
-@MEDIA(MIN-WIDTH-1024PX){
-    NAV{
-        DISPLAY:FLEX;
-        FLEX-FDIRECTION:COLUMN;
-        GAP:50PX;
-    }
+@media (min-width:1024px) {
+  nav{
+    display: flex;
+    flex-direction:row ;
+    gap: 50px;
+  }   
+
 }
 #p1{
     font-style: italic;
@@ -65,11 +68,14 @@ nav{
     font-size: xx-large;
 }
 .grid{
-    display:grid;
+    display: grid;
+   
 }
-@MEDIA(MIN-WIDTH:1024PX){
-    .GRID{
-        DISPLAY:GRID;
-        GRID-TEMPLATE-COLUMNS:33% 33% 33%;
+@media (min-width:1024px) {
+    .grid{
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+
     }
+    
 }
